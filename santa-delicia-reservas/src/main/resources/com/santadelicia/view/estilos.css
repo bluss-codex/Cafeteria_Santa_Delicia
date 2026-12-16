@@ -1,0 +1,70 @@
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", "System";
+    -fx-font-size: 13px;
+    -fx-background-color: #FBF6F0;
+}
+.encabezado {
+    -fx-background-color: #4E342E;
+    -fx-padding: 14 20 14 20;
+}
+.titulo {
+    -fx-text-fill: #FFF8E1;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+.subtitulo {
+    -fx-text-fill: #D7CCC8;
+}
+.button {
+    -fx-background-color: #EFEBE9;
+    -fx-text-fill: #4E342E;
+    -fx-background-radius: 6;
+    -fx-padding: 7 16 7 16;
+    -fx-cursor: hand;
+}
+.button:hover { -fx-background-color: #D7CCC8; }
+.boton-primario { -fx-background-color: #8D6E63; -fx-text-fill: white; -fx-font-weight: bold; }
+.boton-primario:hover { -fx-background-color: #6D4C41; }
+.boton-peligro { -fx-background-color: #C0504D; -fx-text-fill: white; }
+.boton-peligro:hover { -fx-background-color: #A33B38; }
+
+.text-field, .combo-box, .date-picker {
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-border-color: #BCAAA4;
+    -fx-background-color: white;
+}
+.text-field:focused, .combo-box:focused { -fx-border-color: #8D6E63; }
+.text-field:disabled, .combo-box:disabled, .date-picker:disabled { -fx-opacity: 0.55; }
+
+.seccion {
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-text-fill: #5D4037;
+    -fx-padding: 8 0 2 0;
+}
+.etiqueta-error {
+    -fx-text-fill: #B3261E;
+    -fx-font-weight: bold;
+    -fx-wrap-text: true;
+}
+.etiqueta-info { -fx-text-fill: #6D4C41; }
+.scroll-pane { -fx-background-color: transparent; }
+.scroll-pane > .viewport { -fx-background-color: transparent; }
+
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #D7CCC8;
+    -fx-border-radius: 6;
+}
+.table-view .column-header-background { -fx-background-color: #6D4C41; }
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: #6D4C41;
+    -fx-border-color: #8D6E63;
+}
+.table-view .column-header .label { -fx-text-fill: #FFF8E1; -fx-font-weight: bold; }
+
+.table-row-cell.fila-pendiente  { -fx-background: #FFF3C4; }
+.table-row-cell.fila-confirmada { -fx-background: #D3E8FA; }
+.table-row-cell.fila-realizada  { -fx-background: #D6EDD0; }
+.table-row-cell:filled:selected { -fx-background: #A1887F; }
